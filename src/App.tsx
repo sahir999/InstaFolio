@@ -259,7 +259,7 @@ export default function InstagramPortfolio() {
         <div className="flex items-start gap-8">
           <div className="w-32 h-32 rounded-full bg-gradient-to-br from-purple-500 via-pink-500 to-orange-500 p-1">
             <div className="w-full h-full rounded-full bg-black flex items-center justify-center">
-              <div className="w-28 h-28 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white font-bold text-4xl">
+              <div className="w-28 h-28 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white font-bold text-4xl cursor-pointer">
                 SS
               </div>
             </div>
