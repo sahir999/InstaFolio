@@ -209,7 +209,7 @@ export default function InstagramPortfolio() {
           </button>
 
           {/* Story Content */}
-          <div onClick={nextStory} className="w-full max-w-md h-full flex items-center justify-center bg-gradient-to-br from-purple-900 via-pink-900 to-red-900 p-8">
+          <div onClick={nextStory} className="w-full max-w-md h-full flex items-center justify-center bg-gradient-to-br from-purple-900 via-pink-900 to-red-900 p-8 cursor-pointer">
             <div className="text-white">
               {storyContent[currentStory].content}
             </div>
@@ -243,7 +243,7 @@ export default function InstagramPortfolio() {
             >
               <div className={`w-20 h-20 rounded-full bg-gradient-to-tr ${story.gradient} p-0.5`}>
                 <div className="w-full h-full rounded-full bg-black flex items-center justify-center">
-                  <div className={`w-16 h-16 rounded-full bg-gradient-to-br ${story.gradient} flex items-center justify-center text-white font-bold text-sm`}>
+                  <div className={`w-16 h-16 rounded-full bg-gradient-to-br ${story.gradient} flex items-center justify-center text-white font-bold text-sm cursor-pointer`}>
                     {story.title.charAt(0)}
                   </div>
                 </div>
